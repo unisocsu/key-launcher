@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מסך הבית</string>
+    <string name="add_widget">+ הוסף וידג\'ט</string>
+    <string name="widget_placeholder">הוסף וידג\'ט כאן</string>
+    <string name="remove_widget_title">הסרת וידג\'ט</string>
+    <string name="remove_widget_message">להסיר את הווידג\'ט מהמסך?</string>
+    <string name="remove">הסר</string>
+    <string name="cancel">ביטול</string>
+    <string name="uninstall">הסרת התקנה</string>
+    <string name="uninstall_message">להסיר את התקנת האפליקציה?</string>
+    <string name="no_widgets">לא נמצאו וידג\'טים זמינים</string>
+    <string name="cannot_open_app">לא ניתן לפתוח את האפליקציה</string>
+    <string name="notification_text">מסך הבית פעיל</string>
+    <string name="notification_channel">מסך הבית</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_top">#2B3151</color>
+    <color name="bg_mid">#1F2440</color>
+    <color name="bg_bottom">#12152B</color>
+    <color name="status_bar">#12152B</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="accent">#7F5AF0</color>
+</resources>
